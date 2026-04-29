@@ -55,7 +55,8 @@ export function ChartProvider({ children }) {
     updateData,
     updateChartTitle,
     updateRoughOptions,
-    resetData
+    resetData,
+    setChartType
   }), [
     chartType,
     data,
@@ -65,7 +66,8 @@ export function ChartProvider({ children }) {
     updateData,
     updateChartTitle,
     updateRoughOptions,
-    resetData
+    resetData,
+    setChartType
   ]);
 
   return (

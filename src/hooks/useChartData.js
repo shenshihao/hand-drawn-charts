@@ -59,6 +59,20 @@ export function useChartData() {
     updateData({ ...data, rows: newRows });
   };
 
+  const updateChartData = (chartDataArray) => {
+    if (!chartDataArray || !Array.isArray(chartDataArray)) return;
+
+    const newRows = chartDataArray.map(item => ({
+      label: item.label,
+      value: item.value
+    }));
+
+    updateData({
+      ...data,
+      rows: newRows
+    });
+  };
+
   return {
     data,
     chartData,
@@ -68,6 +82,7 @@ export function useChartData() {
     addRow,
     updateRow,
     deleteRow,
-    updateData
+    updateData,
+    updateChartData
   };
 }

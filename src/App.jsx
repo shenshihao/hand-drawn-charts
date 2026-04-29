@@ -1,6 +1,7 @@
 import { ChartProvider, useChart } from './context/ChartContext';
 import ChartRenderer from './components/ChartRenderer';
 import ChartTypeSelector from './components/ChartTypeSelector';
+import TextInput from './components/TextInput';
 import DataInput from './components/DataInput';
 import FileImport from './components/FileImport';
 import ExportPanel from './components/ExportPanel';
@@ -34,6 +35,8 @@ function AppContent() {
       <main className="main">
         <aside className="sidebar">
           <ChartTypeSelector />
+          <div className="sidebar-divider" />
+          <TextInput />
           <div className="sidebar-divider" />
           <DataInput />
           <div className="sidebar-divider" />
